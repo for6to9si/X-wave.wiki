@@ -8,6 +8,8 @@ opkg install xray_25.8.3_mips32le.ipk
 
 mv /opt/etc/xwave/example.json /opt/etc/xwave/settings.json
 
+далее Ошибка Политику Xwave нужно создать 
+
 ### обновить geosite geoip базу  database=>data
 
 /opt/etc/init.d/S98xray refresh
