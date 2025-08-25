@@ -12,7 +12,7 @@ mv /opt/etc/xwave/example.json /opt/etc/xwave/settings.json
 
 /opt/etc/init.d/S98xray refresh
 
-### запустить крон по обновлению 
+# запустить крон по обновлению 
 
 /opt/etc/init.d/S98xray cron add
 
