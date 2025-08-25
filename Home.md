@@ -8,9 +8,13 @@ opkg install xray_25.8.3_mips32le.ipk
 
 mv /opt/etc/xwave/example.json /opt/etc/xwave/settings.json
 
-/opt/etc/init.d/S98xray refresh обновить geosite geoip базу  database=>data
+обновить geosite geoip базу  database=>data
 
-/opt/etc/init.d/S98xray cron add запустить крон по обновлению 
+/opt/etc/init.d/S98xray refresh
+
+### запустить крон по обновлению 
+
+/opt/etc/init.d/S98xray cron add
 
 я добавил lockFile там храниться номер PID, нужно для другого проекта поэтому в случае некорректного завершения программы из-за некорректного конфига xray,  запускать 
 
